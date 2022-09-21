@@ -6,3 +6,4 @@ To make a nation, create a towny and do /n new [name].
 You can do /t spawn to teleport to your town's spawn and /n spawn to teleport to your nation's spawn.
 You can also view your outposts by doing /t outpost list and teleport to them using /t outpost [name]
 ![image](https://user-images.githubusercontent.com/85582285/191571626-614d8fc4-9f31-4576-890a-e527bb67b0de.png)
+For more information on towny, click [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands#towny)
