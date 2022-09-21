@@ -1,6 +1,8 @@
 ### Getting started
 On this SMP, you can sell items and auction rare/special items on the auction house for money.
 
+You also need money to buy land and form towns and nations.
+
 To check how much money you have, do `/bal` or `/balance`.
 
 To view who has the most money, do `/baltop`.
