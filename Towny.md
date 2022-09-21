@@ -1,7 +1,7 @@
 ### Getting Started
-To create a towny, stand in the chunk you want to call home and do `/t new [name]`.
-To expand your town further, do `/t claim` in areas surrounding your already-owned land, and do `/t claim outpost` in new locations that aren't near your town.
-To make a nation, create a towny and do `/n new [name]`.
+To create a towny, stand in the chunk you want to call home and do `/t new [name]`. It costs $250 to start a town.
+To expand your town further, do `/t claim` in areas surrounding your already-owned land, and do `/t claim outpost` in new locations that aren't near your town. It costs $25 to claim a chunk and $500 to create an outpost.
+To make a nation, create a towny and do `/n new [name]`. It costs $1000 to form a nation.
 
 You can do `/t spawn` to teleport to your town's spawn and `/n spawn` to teleport to your nation's spawn.
 You can also view your outposts by doing `/t outpost list` and teleport to them using `/t outpost [name]`
@@ -29,6 +29,8 @@ You may want to change the permissions of what people can do in your town and na
 
 ### Wars
 If you are willing to go to war with a nation, you have come to the right place.
+
+Claiming land via a war doesn't cost any money.
 
 To start a war, you have to:
 * Declare the other nation as enemies (`/n enemy add [nation name]`)
