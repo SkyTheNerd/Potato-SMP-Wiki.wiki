@@ -10,6 +10,7 @@ You can also view your outposts by doing `/t outpost list` and teleport to them 
 
 ### Enemies and Allies
 If you want to go to war with a nation, you will declare them enemies.
+
 To add a nation as an enemy, do `/n enemy add [nation name]`.
 
 You also might want to be allied with a nation.
