@@ -25,6 +25,7 @@ You may want to change the permissions of what people can do in your town and na
 `/t toggle` allows you to change what outsiders can do in your territory. `/n toggle` does the same thing but with different permissions.
 
 `/res toggle` allows you to change what residents and allies can do in your territory.
+> Note: PVP, Explosions, and Fire can not be turned off.
 
 ### Wars
 If you are willing to go to war with a nation, you have come to the right place.
