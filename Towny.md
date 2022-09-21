@@ -13,7 +13,9 @@ If you want to go to war with a nation, you will declare them enemies.
 
 To add a nation as an enemy, do `/n enemy add [nation name]`.
 
+
 You also might want to be allied with a nation.
+
 To add a nation as an ally, do `/n ally add [allies' nation name]`.
 If you make them an ally, you can tp to their outposts, nation, and town. 
 You can modify the people of the nation's permissions on your land via `/res toggle`.
