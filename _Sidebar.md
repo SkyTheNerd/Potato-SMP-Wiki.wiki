@@ -14,3 +14,4 @@
 * [Selling](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Economy#selling)
 * [Auction House](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Economy#auction-house)
 ### [Miscellaneous](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Miscellaneous)
+* [New Crafting Recipes](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Miscellaneous#new-crafting-recipes)
