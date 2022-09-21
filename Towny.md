@@ -3,6 +3,8 @@ To create a towny, stand in the chunk you want to call home and do `/t new [name
 To expand your town further, do `/t claim` in areas surrounding your already-owned land, and do `/t claim outpost` in new locations that aren't near your town. It costs $25 to claim a chunk and $500 to create an outpost.
 To make a nation, create a towny and do `/n new [name]`. It costs $1000 to form a nation.
 
+If you don't know how to obtain money, refer to [the economy guide.](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Economy#getting-started)
+
 You can do `/t spawn` to teleport to your town's spawn and `/n spawn` to teleport to your nation's spawn.
 You can also view your outposts by doing `/t outpost list` and teleport to them using `/t outpost [name]`
 
