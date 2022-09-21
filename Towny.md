@@ -42,4 +42,4 @@ The server will announce the attack, so you will defend the flag until you have 
 
 > The other nation will have to break the flag to defend their land.
 
-For more information on towny, click [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands#towny)
+**For more information on Towny, click [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands#towny)**
