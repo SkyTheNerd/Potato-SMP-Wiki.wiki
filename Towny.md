@@ -9,7 +9,7 @@ You can also view your outposts by doing /t outpost list and teleport to them us
 ![image](https://user-images.githubusercontent.com/85582285/191571626-614d8fc4-9f31-4576-890a-e527bb67b0de.png)
 
 ### Enemies and Allies
-If you want to go to war with a nation, you have to declare them as an enemy.
+If you want to go to war with a nation, you will declare them enemies.
 To add a nation as an enemy, do /n enemy add [nation name].
 
 You also might want to be allied with a nation.
@@ -23,5 +23,19 @@ You may want to change the permissions of what people can do in your town and na
 
 /res toggle allows you to change what residents and allies can do in your territory.
 
+### Wars
+If you are willing to go to war with a nation, you have come to the right place.
+
+To start a war, you have to:
+* Declare the other nation as enemies (/n enemy add [nation name])
+* Have an oak fence
+
+To begin the war, place the oak fence in one of the enemy's chunks. 
+
+> This will place a flag with a timer on top telling you how long you have to defend the flag. There has to be at least one person online at that moment as of right now.
+
+The server will announce the attack, so you will defend the flag until you have successfully taken over the chunk.
+
+> The other nation will have to break the flag to defend their land.
 
 For more information on towny, click [here](https://github.com/TownyAdvanced/Towny/wiki/Towny-Commands#towny)
