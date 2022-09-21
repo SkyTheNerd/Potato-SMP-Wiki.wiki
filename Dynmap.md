@@ -4,6 +4,7 @@ The Potato SMP has a website that has a map on it. To go to it click [here](http
 
 To see yourself on the map, log on to the server and type in the command /dynmap webregister.
 You should see something like this:
+
 ![image](https://user-images.githubusercontent.com/85582285/191577621-1d7a63ee-f8a6-46f5-99cd-53055cd009de.png)
 
 Go on the map and click this button at the bottom right of your screen.
