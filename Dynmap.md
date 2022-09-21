@@ -2,7 +2,7 @@
 The Potato SMP has a website that has a map on it. To go to it click [here](https://map.potatoearth.cf)
 ![image](https://user-images.githubusercontent.com/85582285/191575034-da1a33a8-5e15-41b9-a17c-249f3283e21c.png)
 
-To see yourself on the map, log on to the server and type in the command `/dynmap webregister.`
+To see yourself on the map, log on to the server and type in the command `/dynmap webregister`.
 You should see something like this:
 
 ![image](https://user-images.githubusercontent.com/85582285/191577621-1d7a63ee-f8a6-46f5-99cd-53055cd009de.png)
