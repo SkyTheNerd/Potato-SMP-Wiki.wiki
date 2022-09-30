@@ -15,3 +15,4 @@
 * [Auction House](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Economy#auction-house)
 ### [Miscellaneous](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Miscellaneous)
 * [New Crafting Recipes](https://github.com/SkyTheNerd/Potato-SMP-Wiki/wiki/Miscellaneous#new-crafting-recipes)
+* [Map Features](current price is 2,159, so if my dad pays 1,500 dollars, then it would be 659 dollars, which is still alot.)
