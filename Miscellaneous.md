@@ -2,9 +2,9 @@
 Since the end isn't opening for a while, there are new crafting recipes.
 
 ![image](https://user-images.githubusercontent.com/79011616/191582207-a7191e12-ce86-4c6c-8d93-f07290c84faa.png)
+![crafting-grid (8)](https://user-images.githubusercontent.com/79011616/193423109-da1aac63-ddfd-4d72-b665-999b9ead6fb1.png)
 ![image](https://user-images.githubusercontent.com/79011616/191582221-a45c0d0d-29c0-4487-8864-2c870224679c.png)
 ![crafting-grid (5)](https://user-images.githubusercontent.com/79011616/193422378-0aeda96c-6f09-465a-ab77-97a1b249f6f9.png)
-![crafting-grid (8)](https://user-images.githubusercontent.com/79011616/193423106-62ff437a-7474-48c4-9d34-736aafd6c4ea.png)
 
 
 ## Map Features
