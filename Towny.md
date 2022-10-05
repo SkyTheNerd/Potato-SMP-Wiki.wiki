@@ -28,7 +28,7 @@ You may want to change the permissions of what people can do in your town and na
 
 `/t set perm` allows you to change what certain people can do in your territory. `/n set perm` does the same thing but with different permissions.
 
-`/res toggle` allows you to change what residents can do in your territory.
+`/res toggle` allows you to change what residents can do with their plots.
 > Note: PVP, Explosions, and Fire can not be turned off.
 
 ### Wars
