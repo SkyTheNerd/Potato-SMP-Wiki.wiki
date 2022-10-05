@@ -24,9 +24,11 @@ You can modify the people of the nation's permissions on your land via `/res tog
 ### Permissions
 You may want to change the permissions of what people can do in your town and nation.
 
-`/t toggle` allows you to change what outsiders can do in your territory. `/n toggle` does the same thing but with different permissions.
+`/t toggle` allows you to change town-specific stuff and '/n toggle' allows you to change nation-specific stuff.
 
-`/res toggle` allows you to change what residents and allies can do in your territory.
+`/t set perm` allows you to change what certain people can do in your territory. `/n set perm` does the same thing but with different permissions.
+
+`/res toggle` allows you to change what residents can do in your territory.
 > Note: PVP, Explosions, and Fire can not be turned off.
 
 ### Wars
